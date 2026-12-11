@@ -1,5 +1,7 @@
 # Eesti hüdromeetriajaamade andmed
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=estonia-river-gauges)
+
 Üks leht jaama kohta: asukoht ja ortofoto, tänane vooluhulk koos ajaloolise võrdlusega,
 veetase, veetemperatuur ja kogu mõõtmisperioodi aegrida CSV-na.
 
