@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:17:30Z",
+ "updated": "2026-12-20T13:38:22Z",
  "count": 57,
  "validated_through": "2025-12-31",
  "stations": [
@@ -1253,16 +1253,13 @@
    "validated": false,
    "specific_runoff": 29.0,
    "median_specific_runoff": 3.8,
-   "level_cm": 107,
+   "level_cm": 105,
    "median_level_cm": 71,
    "level_delta_3h": null,
    "level_delta_6h": null,
-   "level_delta_12h": 0,
-   "level_delta_24h": 1,
-   "level_delta_h": {
-    "12h": 13,
-    "24h": 24
-   },
+   "level_delta_12h": null,
+   "level_delta_24h": null,
+   "level_delta_h": {},
    "water_temp": null,
    "median_water_temp": 1.6,
    "measured": {
@@ -1273,7 +1270,7 @@
      "date": "2026-12-19"
     },
     "level": {
-     "time": "2026-12-20T13:00:00Z"
+     "date": "2026-12-19"
     },
     "water_temp": null
    }
@@ -1362,17 +1359,13 @@
    "validated": false,
    "specific_runoff": 4.5,
    "median_specific_runoff": 5.2,
-   "level_cm": 44,
+   "level_cm": 49,
    "median_level_cm": 57,
    "level_delta_3h": null,
-   "level_delta_6h": 0,
-   "level_delta_12h": -1,
-   "level_delta_24h": 2,
-   "level_delta_h": {
-    "6h": 7,
-    "12h": 13,
-    "24h": 24
-   },
+   "level_delta_6h": null,
+   "level_delta_12h": null,
+   "level_delta_24h": null,
+   "level_delta_h": {},
    "water_temp": 2.2,
    "median_water_temp": 0.2,
    "measured": {
@@ -1383,10 +1376,10 @@
      "date": "2026-12-19"
     },
     "level": {
-     "time": "2026-12-20T13:00:00Z"
+     "date": "2026-12-19"
     },
     "water_temp": {
-     "time": "2026-12-20T13:00:00Z"
+     "date": "2026-12-19"
     }
    }
   },
@@ -1810,18 +1803,14 @@
    "validated": false,
    "specific_runoff": 25.3,
    "median_specific_runoff": 8.5,
-   "level_cm": 63,
+   "level_cm": 71,
    "median_level_cm": 58,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -2,
-   "level_delta_24h": -3,
-   "level_delta_h": {
-    "6h": 7,
-    "12h": 13,
-    "24h": 24
-   },
-   "water_temp": 2.7,
+   "level_delta_6h": null,
+   "level_delta_12h": null,
+   "level_delta_24h": null,
+   "level_delta_h": {},
+   "water_temp": 2.2,
    "median_water_temp": 1.5,
    "measured": {
     "q": {
@@ -1831,10 +1820,10 @@
      "date": "2026-12-19"
     },
     "level": {
-     "time": "2026-12-20T13:00:00Z"
+     "date": "2026-12-19"
     },
     "water_temp": {
-     "time": "2026-12-20T13:00:00Z"
+     "date": "2026-12-19"
     }
    }
   },
