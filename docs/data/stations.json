@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:55:46Z",
+ "updated": "2026-12-22T01:23:38Z",
  "count": 57,
  "validated_through": "2025-12-31",
  "stations": [
@@ -31,17 +31,18 @@
    "validated": false,
    "specific_runoff": 20.5,
    "median_specific_runoff": 5.6,
-   "level_cm": 100,
+   "level_cm": 98,
    "median_level_cm": 79,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": -2,
    "level_delta_12h": -2,
-   "level_delta_24h": -3,
+   "level_delta_24h": -5,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.3,
+   "water_temp": 2.5,
    "median_water_temp": 1.0,
    "measured": {
     "q": {
@@ -51,10 +52,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -86,17 +87,18 @@
    "validated": false,
    "specific_runoff": 26.4,
    "median_specific_runoff": 9.1,
-   "level_cm": 115,
+   "level_cm": 117,
    "median_level_cm": 65,
    "level_delta_3h": null,
-   "level_delta_6h": 1,
-   "level_delta_12h": null,
-   "level_delta_24h": 3,
+   "level_delta_6h": 2,
+   "level_delta_12h": 3,
+   "level_delta_24h": 5,
    "level_delta_h": {
-    "6h": 9,
-    "24h": 23
+    "6h": 8,
+    "12h": 17,
+    "24h": 27
    },
-   "water_temp": 1.6,
+   "water_temp": 1.9,
    "median_water_temp": 0.9,
    "measured": {
     "q": {
@@ -106,10 +108,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -141,17 +143,18 @@
    "validated": false,
    "specific_runoff": 46.6,
    "median_specific_runoff": 12.3,
-   "level_cm": 182,
+   "level_cm": 179,
    "median_level_cm": 133,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -13,
-   "level_delta_24h": -18,
+   "level_delta_6h": -3,
+   "level_delta_12h": -4,
+   "level_delta_24h": -16,
    "level_delta_h": {
-    "12h": 16,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.5,
+   "water_temp": 3.6,
    "median_water_temp": 1.5,
    "measured": {
     "q": {
@@ -161,10 +164,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -196,18 +199,18 @@
    "validated": false,
    "specific_runoff": 43.3,
    "median_specific_runoff": 10.6,
-   "level_cm": 180,
+   "level_cm": 178,
    "median_level_cm": 124,
    "level_delta_3h": null,
    "level_delta_6h": -2,
    "level_delta_12h": -4,
-   "level_delta_24h": -7,
+   "level_delta_24h": -6,
    "level_delta_h": {
-    "6h": 9,
-    "12h": 15,
-    "24h": 28
+    "6h": 8,
+    "12h": 17,
+    "24h": 23
    },
-   "water_temp": 2.4,
+   "water_temp": 2.7,
    "median_water_temp": 0.5,
    "measured": {
     "q": {
@@ -217,10 +220,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -252,17 +255,18 @@
    "validated": false,
    "specific_runoff": 19.1,
    "median_specific_runoff": 7.9,
-   "level_cm": 75,
+   "level_cm": 74,
    "median_level_cm": 21,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -3,
-   "level_delta_24h": -8,
+   "level_delta_6h": -1,
+   "level_delta_12h": -2,
+   "level_delta_24h": -7,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.7,
+   "water_temp": 3.0,
    "median_water_temp": 1.6,
    "measured": {
     "q": {
@@ -272,10 +276,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -310,14 +314,15 @@
    "level_cm": 72,
    "median_level_cm": 32,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 2,
+   "level_delta_6h": 0,
+   "level_delta_12h": 0,
    "level_delta_24h": 3,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 1.2,
+   "water_temp": 1.6,
    "median_water_temp": 1.1,
    "measured": {
     "q": {
@@ -327,10 +332,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -362,17 +367,18 @@
    "validated": false,
    "specific_runoff": 11.3,
    "median_specific_runoff": 6.0,
-   "level_cm": 130,
+   "level_cm": 131,
    "median_level_cm": 80,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 0,
+   "level_delta_6h": 1,
+   "level_delta_12h": 1,
    "level_delta_24h": 2,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.1,
+   "water_temp": 2.3,
    "median_water_temp": 0.3,
    "measured": {
     "q": {
@@ -382,10 +388,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -469,17 +475,18 @@
    "validated": false,
    "specific_runoff": 29.0,
    "median_specific_runoff": 7.9,
-   "level_cm": 209,
+   "level_cm": 212,
    "median_level_cm": 110,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": 3,
    "level_delta_12h": 4,
-   "level_delta_24h": 14,
+   "level_delta_24h": 12,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.7,
+   "water_temp": 2.9,
    "median_water_temp": 0.6,
    "measured": {
     "q": {
@@ -489,10 +496,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -524,17 +531,18 @@
    "validated": false,
    "specific_runoff": 27.9,
    "median_specific_runoff": 9.0,
-   "level_cm": 120,
+   "level_cm": 118,
    "median_level_cm": 82,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -2,
-   "level_delta_24h": -3,
+   "level_delta_6h": -2,
+   "level_delta_12h": -4,
+   "level_delta_24h": -4,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 17,
+    "24h": 23
    },
-   "water_temp": 2.5,
+   "water_temp": 2.7,
    "median_water_temp": 0.6,
    "measured": {
     "q": {
@@ -544,10 +552,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -579,17 +587,18 @@
    "validated": false,
    "specific_runoff": 51.5,
    "median_specific_runoff": 8.5,
-   "level_cm": 169,
+   "level_cm": 164,
    "median_level_cm": 68,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -8,
-   "level_delta_24h": -16,
+   "level_delta_6h": -5,
+   "level_delta_12h": -6,
+   "level_delta_24h": -18,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.1,
+   "water_temp": 3.2,
    "median_water_temp": 1.3,
    "measured": {
     "q": {
@@ -599,10 +608,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -634,17 +643,18 @@
    "validated": false,
    "specific_runoff": 31.6,
    "median_specific_runoff": 9.4,
-   "level_cm": 153,
+   "level_cm": 152,
    "median_level_cm": 104,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -2,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
    "level_delta_24h": -4,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.7,
+   "water_temp": 3.8,
    "median_water_temp": 2.6,
    "measured": {
     "q": {
@@ -654,10 +664,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -692,14 +702,15 @@
    "level_cm": 243,
    "median_level_cm": 170,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": 0,
    "level_delta_12h": 0,
-   "level_delta_24h": 0,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.5,
+   "water_temp": 3.7,
    "median_water_temp": 2.2,
    "measured": {
     "q": {
@@ -709,10 +720,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -744,17 +755,18 @@
    "validated": false,
    "specific_runoff": 13.6,
    "median_specific_runoff": 6.8,
-   "level_cm": 186,
+   "level_cm": 188,
    "median_level_cm": 137,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 2,
-   "level_delta_24h": 4,
+   "level_delta_6h": 2,
+   "level_delta_12h": 3,
+   "level_delta_24h": 5,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.4,
+   "water_temp": 2.5,
    "median_water_temp": 1.0,
    "measured": {
     "q": {
@@ -764,10 +776,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -799,17 +811,18 @@
    "validated": false,
    "specific_runoff": 59.7,
    "median_specific_runoff": 8.6,
-   "level_cm": 108,
+   "level_cm": 105,
    "median_level_cm": 80,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -8,
-   "level_delta_24h": -19,
+   "level_delta_6h": -3,
+   "level_delta_12h": -5,
+   "level_delta_24h": -16,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 4.6,
+   "water_temp": 4.7,
    "median_water_temp": 2.9,
    "measured": {
     "q": {
@@ -819,10 +832,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -854,17 +867,18 @@
    "validated": false,
    "specific_runoff": 37.9,
    "median_specific_runoff": 8.6,
-   "level_cm": 122,
+   "level_cm": 119,
    "median_level_cm": 79,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -5,
+   "level_delta_6h": -3,
+   "level_delta_12h": -4,
    "level_delta_24h": -11,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.8,
+   "water_temp": 4.1,
    "median_water_temp": 2.2,
    "measured": {
     "q": {
@@ -874,10 +888,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -962,14 +976,15 @@
    "level_cm": 99,
    "median_level_cm": 87,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -1,
+   "level_delta_6h": 0,
+   "level_delta_12h": 1,
    "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 16,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 4.3,
+   "water_temp": 4.5,
    "median_water_temp": 2.6,
    "measured": {
     "q": {
@@ -979,10 +994,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1014,17 +1029,18 @@
    "validated": false,
    "specific_runoff": 43.6,
    "median_specific_runoff": 11.6,
-   "level_cm": 173,
+   "level_cm": 170,
    "median_level_cm": 114,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -7,
-   "level_delta_24h": -17,
+   "level_delta_6h": -3,
+   "level_delta_12h": -10,
+   "level_delta_24h": -15,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 17,
+    "24h": 23
    },
-   "water_temp": 4.1,
+   "water_temp": 4.3,
    "median_water_temp": 2.4,
    "measured": {
     "q": {
@@ -1034,10 +1050,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1069,17 +1085,18 @@
    "validated": false,
    "specific_runoff": 42.4,
    "median_specific_runoff": 11.3,
-   "level_cm": 88,
+   "level_cm": 87,
    "median_level_cm": 67,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -1,
-   "level_delta_24h": -6,
+   "level_delta_6h": -1,
+   "level_delta_12h": -2,
+   "level_delta_24h": -5,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 4.7,
+   "water_temp": 4.9,
    "median_water_temp": 3.7,
    "measured": {
     "q": {
@@ -1089,10 +1106,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1124,17 +1141,18 @@
    "validated": false,
    "specific_runoff": 15.8,
    "median_specific_runoff": 9.2,
-   "level_cm": 127,
+   "level_cm": 128,
    "median_level_cm": 111,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -1,
+   "level_delta_6h": 1,
+   "level_delta_12h": 1,
    "level_delta_24h": 0,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.6,
+   "water_temp": 3.1,
    "median_water_temp": 1.3,
    "measured": {
     "q": {
@@ -1144,10 +1162,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1179,17 +1197,18 @@
    "validated": false,
    "specific_runoff": 14.3,
    "median_specific_runoff": 8.6,
-   "level_cm": 233,
+   "level_cm": 235,
    "median_level_cm": 165,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 3,
-   "level_delta_24h": 11,
+   "level_delta_6h": 2,
+   "level_delta_12h": 5,
+   "level_delta_24h": 9,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 17,
+    "24h": 23
    },
-   "water_temp": 2.3,
+   "water_temp": 2.5,
    "median_water_temp": 1.7,
    "measured": {
     "q": {
@@ -1199,10 +1218,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1234,7 +1253,7 @@
    "validated": false,
    "specific_runoff": 28.9,
    "median_specific_runoff": 3.8,
-   "level_cm": 106,
+   "level_cm": 103,
    "median_level_cm": 71,
    "level_delta_3h": null,
    "level_delta_6h": null,
@@ -1251,7 +1270,7 @@
      "date": "2026-12-20"
     },
     "level": {
-     "date": "2026-12-20"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": null
    }
@@ -1332,15 +1351,16 @@
    "validated": false,
    "specific_runoff": 4.5,
    "median_specific_runoff": 5.2,
-   "level_cm": 49,
+   "level_cm": 50,
    "median_level_cm": 57,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": 1,
    "level_delta_12h": 2,
-   "level_delta_24h": 5,
+   "level_delta_24h": 6,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
    "water_temp": 2.3,
    "median_water_temp": 0.2,
@@ -1352,10 +1372,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1390,14 +1410,15 @@
    "level_cm": 155,
    "median_level_cm": 62,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 2,
-   "level_delta_24h": 6,
+   "level_delta_6h": 0,
+   "level_delta_12h": 1,
+   "level_delta_24h": 3,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.7,
+   "water_temp": 2.9,
    "median_water_temp": 0.6,
    "measured": {
     "q": {
@@ -1407,10 +1428,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1442,17 +1463,18 @@
    "validated": false,
    "specific_runoff": 30.3,
    "median_specific_runoff": 6.0,
-   "level_cm": 92,
+   "level_cm": 91,
    "median_level_cm": 34,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -1,
-   "level_delta_24h": -4,
+   "level_delta_6h": -1,
+   "level_delta_12h": -2,
+   "level_delta_24h": -3,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.8,
+   "water_temp": 3.1,
    "median_water_temp": 0.3,
    "measured": {
     "q": {
@@ -1462,10 +1484,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1497,18 +1519,18 @@
    "validated": false,
    "specific_runoff": 33.7,
    "median_specific_runoff": 9.5,
-   "level_cm": 151,
+   "level_cm": 150,
    "median_level_cm": 139,
    "level_delta_3h": null,
    "level_delta_6h": -1,
-   "level_delta_12h": -1,
-   "level_delta_24h": 0,
+   "level_delta_12h": -2,
+   "level_delta_24h": -2,
    "level_delta_h": {
-    "6h": 9,
-    "12h": 15,
+    "6h": 8,
+    "12h": 17,
     "24h": 23
    },
-   "water_temp": 3.3,
+   "water_temp": 3.5,
    "median_water_temp": 1.3,
    "measured": {
     "q": {
@@ -1518,10 +1540,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1553,17 +1575,18 @@
    "validated": false,
    "specific_runoff": 10.7,
    "median_specific_runoff": 6.1,
-   "level_cm": 113,
+   "level_cm": 112,
    "median_level_cm": 65,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": -1,
    "level_delta_12h": -1,
-   "level_delta_24h": -1,
+   "level_delta_24h": -2,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.1,
+   "water_temp": 3.3,
    "median_water_temp": 2.4,
    "measured": {
     "q": {
@@ -1573,10 +1596,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1608,17 +1631,18 @@
    "validated": false,
    "specific_runoff": 15.1,
    "median_specific_runoff": 5.9,
-   "level_cm": 80,
+   "level_cm": 77,
    "median_level_cm": 50,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": -3,
    "level_delta_12h": -4,
-   "level_delta_24h": -9,
+   "level_delta_24h": -10,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.4,
+   "water_temp": 3.8,
    "median_water_temp": 1.0,
    "measured": {
     "q": {
@@ -1628,10 +1652,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1663,15 +1687,16 @@
    "validated": false,
    "specific_runoff": 31.8,
    "median_specific_runoff": 8.8,
-   "level_cm": 143,
+   "level_cm": 141,
    "median_level_cm": 74,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": -2,
    "level_delta_12h": -3,
-   "level_delta_24h": -5,
+   "level_delta_24h": -6,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
    "water_temp": 5.1,
    "median_water_temp": 2.3,
@@ -1683,10 +1708,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1721,14 +1746,15 @@
    "level_cm": 110,
    "median_level_cm": 42,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": 0,
    "level_delta_12h": 0,
    "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.1,
+   "water_temp": 3.4,
    "median_water_temp": 2.0,
    "measured": {
     "q": {
@@ -1738,10 +1764,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1773,17 +1799,18 @@
    "validated": false,
    "specific_runoff": 22.4,
    "median_specific_runoff": 8.3,
-   "level_cm": 60,
+   "level_cm": 59,
    "median_level_cm": 58,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": -1,
    "level_delta_12h": -1,
    "level_delta_24h": -3,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.3,
+   "water_temp": 3.6,
    "median_water_temp": 1.6,
    "measured": {
     "q": {
@@ -1793,10 +1820,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1828,17 +1855,18 @@
    "validated": false,
    "specific_runoff": 29.4,
    "median_specific_runoff": 8.7,
-   "level_cm": 198,
+   "level_cm": 197,
    "median_level_cm": 95,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -3,
-   "level_delta_24h": -1,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
+   "level_delta_24h": -2,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.0,
+   "water_temp": 3.1,
    "median_water_temp": 0.9,
    "measured": {
     "q": {
@@ -1848,10 +1876,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -1987,17 +2015,18 @@
    "validated": false,
    "specific_runoff": 20.8,
    "median_specific_runoff": 7.9,
-   "level_cm": 168,
+   "level_cm": 167,
    "median_level_cm": 116,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 0,
-   "level_delta_24h": 1,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.1,
+   "water_temp": 3.3,
    "median_water_temp": 1.4,
    "measured": {
     "q": {
@@ -2007,10 +2036,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2042,17 +2071,18 @@
    "validated": false,
    "specific_runoff": 23.4,
    "median_specific_runoff": 9.3,
-   "level_cm": 59,
+   "level_cm": 61,
    "median_level_cm": 48,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -2,
-   "level_delta_24h": -3,
+   "level_delta_6h": 2,
+   "level_delta_12h": 0,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 4.0,
+   "water_temp": 4.4,
    "median_water_temp": 1.8,
    "measured": {
     "q": {
@@ -2062,10 +2092,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2103,17 +2133,18 @@
    "validated": false,
    "specific_runoff": 40.4,
    "median_specific_runoff": 7.4,
-   "level_cm": 222,
+   "level_cm": 223,
    "median_level_cm": 94,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -3,
-   "level_delta_24h": -2,
+   "level_delta_6h": 1,
+   "level_delta_12h": 0,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.5,
+   "water_temp": 2.7,
    "median_water_temp": 1.5,
    "measured": {
     "q": {
@@ -2123,10 +2154,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2158,17 +2189,18 @@
    "validated": false,
    "specific_runoff": 53.1,
    "median_specific_runoff": 15.6,
-   "level_cm": 153,
+   "level_cm": 148,
    "median_level_cm": 112,
    "level_delta_3h": null,
-   "level_delta_6h": null,
+   "level_delta_6h": -5,
    "level_delta_12h": -6,
-   "level_delta_24h": -13,
+   "level_delta_24h": -15,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.3,
+   "water_temp": 3.6,
    "median_water_temp": 1.1,
    "measured": {
     "q": {
@@ -2178,10 +2210,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2213,17 +2245,17 @@
    "validated": false,
    "specific_runoff": 38.1,
    "median_specific_runoff": 10.6,
-   "level_cm": 142,
+   "level_cm": 138,
    "median_level_cm": 89,
    "level_delta_3h": null,
-   "level_delta_6h": -6,
-   "level_delta_12h": null,
-   "level_delta_24h": -14,
+   "level_delta_6h": -4,
+   "level_delta_12h": -10,
+   "level_delta_24h": null,
    "level_delta_h": {
-    "6h": 9,
-    "24h": 23
+    "6h": 8,
+    "12h": 17
    },
-   "water_temp": 3.2,
+   "water_temp": 3.4,
    "median_water_temp": 0.5,
    "measured": {
     "q": {
@@ -2233,10 +2265,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2320,17 +2352,17 @@
    "validated": false,
    "specific_runoff": 43.3,
    "median_specific_runoff": 15.4,
-   "level_cm": 199,
+   "level_cm": 193,
    "median_level_cm": 130,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -16,
-   "level_delta_24h": -19,
+   "level_delta_6h": -6,
+   "level_delta_12h": null,
+   "level_delta_24h": -22,
    "level_delta_h": {
-    "12h": 16,
-    "24h": 20
+    "6h": 7,
+    "24h": 23
    },
-   "water_temp": 3.5,
+   "water_temp": 3.7,
    "median_water_temp": 1.3,
    "measured": {
     "q": {
@@ -2340,10 +2372,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2378,14 +2410,15 @@
    "level_cm": 72,
    "median_level_cm": 63,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 0,
+   "level_delta_6h": 0,
+   "level_delta_12h": -1,
    "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 4.2,
+   "water_temp": 4.5,
    "median_water_temp": 2.6,
    "measured": {
     "q": {
@@ -2395,10 +2428,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2430,17 +2463,18 @@
    "validated": false,
    "specific_runoff": 54.2,
    "median_specific_runoff": 5.8,
-   "level_cm": 128,
+   "level_cm": 127,
    "median_level_cm": 61,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -3,
-   "level_delta_24h": -7,
+   "level_delta_6h": -1,
+   "level_delta_12h": -4,
+   "level_delta_24h": -6,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 17,
+    "24h": 23
    },
-   "water_temp": 2.0,
+   "water_temp": 2.2,
    "median_water_temp": 0.1,
    "measured": {
     "q": {
@@ -2450,10 +2484,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2485,17 +2519,18 @@
    "validated": false,
    "specific_runoff": 28.2,
    "median_specific_runoff": 10.6,
-   "level_cm": 88,
+   "level_cm": 87,
    "median_level_cm": 64,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -6,
-   "level_delta_24h": -13,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
+   "level_delta_24h": -12,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.6,
+   "water_temp": 3.9,
    "median_water_temp": 1.2,
    "measured": {
     "q": {
@@ -2505,10 +2540,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2543,14 +2578,15 @@
    "level_cm": 107,
    "median_level_cm": 48,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 2,
-   "level_delta_24h": 8,
+   "level_delta_6h": 0,
+   "level_delta_12h": 1,
+   "level_delta_24h": 5,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 1.9,
+   "water_temp": 2.1,
    "median_water_temp": 0.4,
    "measured": {
     "q": {
@@ -2560,10 +2596,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2595,17 +2631,18 @@
    "validated": false,
    "specific_runoff": 32.3,
    "median_specific_runoff": 10.2,
-   "level_cm": 55,
+   "level_cm": 54,
    "median_level_cm": 52,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 0,
-   "level_delta_24h": 0,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.3,
+   "water_temp": 2.6,
    "median_water_temp": 1.0,
    "measured": {
     "q": {
@@ -2615,10 +2652,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2650,17 +2687,18 @@
    "validated": false,
    "specific_runoff": 48.5,
    "median_specific_runoff": 14.9,
-   "level_cm": 86,
+   "level_cm": 85,
    "median_level_cm": 74,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -4,
-   "level_delta_24h": -6,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
+   "level_delta_24h": -5,
    "level_delta_h": {
-    "12h": 16,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.0,
+   "water_temp": 3.4,
    "median_water_temp": 0.2,
    "measured": {
     "q": {
@@ -2670,10 +2708,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2705,17 +2743,18 @@
    "validated": false,
    "specific_runoff": 33.0,
    "median_specific_runoff": 9.7,
-   "level_cm": 134,
+   "level_cm": 132,
    "median_level_cm": 98,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -4,
-   "level_delta_24h": -12,
+   "level_delta_6h": -2,
+   "level_delta_12h": -3,
+   "level_delta_24h": -10,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.8,
+   "water_temp": 4.1,
    "median_water_temp": 1.6,
    "measured": {
     "q": {
@@ -2725,10 +2764,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2760,17 +2799,18 @@
    "validated": false,
    "specific_runoff": 42.5,
    "median_specific_runoff": 8.8,
-   "level_cm": 213,
+   "level_cm": 215,
    "median_level_cm": 108,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 4,
-   "level_delta_24h": 9,
+   "level_delta_6h": 2,
+   "level_delta_12h": 3,
+   "level_delta_24h": 8,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.8,
+   "water_temp": 3.9,
    "median_water_temp": 2.4,
    "measured": {
     "q": {
@@ -2780,10 +2820,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2870,7 +2910,7 @@
    "level_delta_12h": null,
    "level_delta_24h": null,
    "level_delta_h": {},
-   "water_temp": 2.9,
+   "water_temp": 3.1,
    "median_water_temp": 1.1,
    "measured": {
     "q": {
@@ -2881,7 +2921,7 @@
     },
     "level": null,
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2913,17 +2953,18 @@
    "validated": false,
    "specific_runoff": 31.8,
    "median_specific_runoff": 11.4,
-   "level_cm": 104,
+   "level_cm": 103,
    "median_level_cm": 81,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -2,
-   "level_delta_24h": -7,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
+   "level_delta_24h": -6,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 3.8,
+   "water_temp": 4.0,
    "median_water_temp": 2.0,
    "measured": {
     "q": {
@@ -2933,10 +2974,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -2968,17 +3009,17 @@
    "validated": false,
    "specific_runoff": 10.9,
    "median_specific_runoff": 8.2,
-   "level_cm": 74,
+   "level_cm": 75,
    "median_level_cm": 64,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": 1,
-   "level_delta_24h": 1,
+   "level_delta_6h": 1,
+   "level_delta_12h": null,
+   "level_delta_24h": 2,
    "level_delta_h": {
-    "12h": 15,
+    "6h": 8,
     "24h": 23
    },
-   "water_temp": 1.8,
+   "water_temp": 2.1,
    "median_water_temp": 0.8,
    "measured": {
     "q": {
@@ -2988,10 +3029,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T17:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -3032,14 +3073,15 @@
    "level_cm": 44,
    "median_level_cm": 13,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -1,
-   "level_delta_24h": 0,
+   "level_delta_6h": 0,
+   "level_delta_12h": 0,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.8,
+   "water_temp": 2.9,
    "median_water_temp": 0.9,
    "measured": {
     "q": {
@@ -3049,10 +3091,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   },
@@ -3084,17 +3126,18 @@
    "validated": false,
    "specific_runoff": 10.9,
    "median_specific_runoff": 7.9,
-   "level_cm": 154,
+   "level_cm": 150,
    "median_level_cm": 158,
    "level_delta_3h": null,
-   "level_delta_6h": null,
-   "level_delta_12h": -9,
-   "level_delta_24h": -12,
+   "level_delta_6h": -4,
+   "level_delta_12h": -5,
+   "level_delta_24h": -17,
    "level_delta_h": {
-    "12h": 10,
-    "24h": 24
+    "6h": 7,
+    "12h": 8,
+    "24h": 23
    },
-   "water_temp": 2.5,
+   "water_temp": 2.7,
    "median_water_temp": 1.1,
    "measured": {
     "q": {
@@ -3104,10 +3147,10 @@
      "date": "2026-12-20"
     },
     "level": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-21T18:00:00Z"
+     "time": "2026-12-22T01:00:00Z"
     }
    }
   }
