@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:57:09Z",
+ "updated": "2026-12-23T15:02:26Z",
  "count": 57,
  "validated_through": "2025-12-31",
  "stations": [
@@ -16,7 +16,7 @@
    "opened": 1959,
    "automated": 2007,
    "series_start": "01.10.1959",
-   "series_days": 24554,
+   "series_days": 24555,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8821000.jpg",
@@ -25,37 +25,37 @@
     }
    ],
    "notes": [],
-   "q": 18.0,
+   "q": 16.5,
    "median_now": 5.02,
    "percentile": 100,
    "validated": false,
-   "specific_runoff": 20.1,
+   "specific_runoff": 18.4,
    "median_specific_runoff": 5.6,
-   "level_cm": 96,
-   "median_level_cm": 79,
+   "level_cm": 99,
+   "median_level_cm": 80,
    "level_delta_3h": null,
-   "level_delta_6h": 2,
-   "level_delta_12h": 2,
-   "level_delta_24h": 0,
+   "level_delta_6h": 3,
+   "level_delta_12h": 5,
+   "level_delta_24h": 5,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 2.8,
-   "median_water_temp": 1.0,
+   "water_temp": 2.9,
+   "median_water_temp": 1.1,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -72,7 +72,7 @@
    "opened": 1977,
    "automated": 2010,
    "series_start": "14.11.1977",
-   "series_days": 17935,
+   "series_days": 17936,
    "photos": [
     {
      "file": "photos/ortofoto/SJA9946000.jpg",
@@ -81,38 +81,30 @@
     }
    ],
    "notes": [],
-   "q": 3.91,
+   "q": 4.37,
    "median_now": 1.25,
    "percentile": 99,
    "validated": false,
-   "specific_runoff": 28.5,
+   "specific_runoff": 31.9,
    "median_specific_runoff": 9.1,
-   "level_cm": 124,
-   "median_level_cm": 65,
+   "level_cm": null,
+   "median_level_cm": 64,
    "level_delta_3h": null,
-   "level_delta_6h": 2,
-   "level_delta_12h": 2,
-   "level_delta_24h": 3,
-   "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 18
-   },
-   "water_temp": 2.8,
+   "level_delta_6h": null,
+   "level_delta_12h": null,
+   "level_delta_24h": null,
+   "level_delta_h": {},
+   "water_temp": null,
    "median_water_temp": 0.9,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
-    "level": {
-     "time": "2026-12-23T09:00:00Z"
-    },
-    "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
-    }
+    "level": null,
+    "water_temp": null
    }
   },
   {
@@ -128,7 +120,7 @@
    "opened": 1985,
    "automated": 2006,
    "series_start": "01.11.1985",
-   "series_days": 11356,
+   "series_days": 11357,
    "photos": [
     {
      "file": "photos/ortofoto/SJA9683000.jpg",
@@ -137,37 +129,37 @@
     }
    ],
    "notes": [],
-   "q": 12.5,
-   "median_now": 3.99,
-   "percentile": 93,
+   "q": 11.3,
+   "median_now": 4.05,
+   "percentile": 91,
    "validated": false,
-   "specific_runoff": 38.8,
-   "median_specific_runoff": 12.4,
+   "specific_runoff": 35.1,
+   "median_specific_runoff": 12.6,
    "level_cm": 170,
-   "median_level_cm": 133,
+   "median_level_cm": 132,
    "level_delta_3h": null,
-   "level_delta_6h": -3,
-   "level_delta_12h": -5,
-   "level_delta_24h": -9,
+   "level_delta_6h": 0,
+   "level_delta_12h": -3,
+   "level_delta_24h": -7,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.3,
-   "median_water_temp": 1.6,
+   "median_water_temp": 1.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -184,7 +176,7 @@
    "opened": 2010,
    "automated": 2010,
    "series_start": "16.06.2010",
-   "series_days": 5834,
+   "series_days": 5835,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2401000.jpg",
@@ -193,37 +185,35 @@
     }
    ],
    "notes": [],
-   "q": 15.6,
-   "median_now": 4.16,
+   "q": 14.3,
+   "median_now": 4.34,
    "percentile": 100,
    "validated": false,
-   "specific_runoff": 40.2,
-   "median_specific_runoff": 10.7,
-   "level_cm": 174,
+   "specific_runoff": 36.9,
+   "median_specific_runoff": 11.2,
+   "level_cm": 171,
    "median_level_cm": 124,
    "level_delta_3h": null,
-   "level_delta_6h": -2,
-   "level_delta_12h": -4,
-   "level_delta_24h": -6,
+   "level_delta_6h": null,
+   "level_delta_12h": null,
+   "level_delta_24h": -3,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 14,
-    "24h": 22
+    "24h": 24
    },
-   "water_temp": 3.4,
-   "median_water_temp": 0.8,
+   "water_temp": 3.8,
+   "median_water_temp": 0.9,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-22T15:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-22T15:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -240,7 +230,7 @@
    "opened": 1931,
    "automated": 2006,
    "series_start": "20.07.1931",
-   "series_days": 12681,
+   "series_days": 12682,
    "photos": [
     {
      "file": "photos/ortofoto/SJA7196000.jpg",
@@ -249,37 +239,37 @@
     }
    ],
    "notes": [],
-   "q": 3.98,
-   "median_now": 1.83,
-   "percentile": 97,
+   "q": 3.63,
+   "median_now": 1.84,
+   "percentile": 95,
    "validated": false,
-   "specific_runoff": 17.2,
-   "median_specific_runoff": 7.9,
-   "level_cm": 71,
+   "specific_runoff": 15.7,
+   "median_specific_runoff": 8.0,
+   "level_cm": 75,
    "median_level_cm": 21,
    "level_delta_3h": null,
-   "level_delta_6h": 2,
-   "level_delta_12h": 2,
-   "level_delta_24h": -1,
+   "level_delta_6h": 4,
+   "level_delta_12h": 6,
+   "level_delta_24h": 4,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.6,
+   "water_temp": 3.7,
    "median_water_temp": 1.6,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -296,7 +286,7 @@
    "opened": 1876,
    "automated": 2010,
    "series_start": "03.03.1876",
-   "series_days": 24156,
+   "series_days": 24157,
    "photos": [
     {
      "file": "photos/ortofoto/SJA5524000.jpg",
@@ -305,37 +295,37 @@
     }
    ],
    "notes": [],
-   "q": 11.7,
+   "q": 12.0,
    "median_now": 15.0,
-   "percentile": 25,
+   "percentile": 27,
    "validated": false,
-   "specific_runoff": 3.5,
+   "specific_runoff": 3.6,
    "median_specific_runoff": 4.5,
-   "level_cm": 75,
+   "level_cm": 76,
    "median_level_cm": 32,
    "level_delta_3h": null,
    "level_delta_6h": 1,
    "level_delta_12h": 2,
    "level_delta_24h": 3,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 1.6,
    "median_water_temp": 1.1,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -352,7 +342,7 @@
    "opened": 1867,
    "automated": 2010,
    "series_start": "01.04.1867",
-   "series_days": 38341,
+   "series_days": 38342,
    "photos": [
     {
      "file": "photos/ortofoto/SJA7331000.jpg",
@@ -361,37 +351,37 @@
     }
    ],
    "notes": [],
-   "q": 90.3,
-   "median_now": 47.4,
-   "percentile": 92,
+   "q": 91.6,
+   "median_now": 47.25,
+   "percentile": 93,
    "validated": false,
-   "specific_runoff": 11.5,
+   "specific_runoff": 11.7,
    "median_specific_runoff": 6.0,
-   "level_cm": 136,
+   "level_cm": 137,
    "median_level_cm": 80,
    "level_delta_3h": null,
-   "level_delta_6h": 2,
+   "level_delta_6h": 1,
    "level_delta_12h": 3,
-   "level_delta_24h": 4,
+   "level_delta_24h": 5,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.0,
+   "water_temp": 3.1,
    "median_water_temp": 0.3,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -408,7 +398,7 @@
    "opened": 1969,
    "automated": 2010,
    "series_start": "01.07.1969",
-   "series_days": 20993,
+   "series_days": 20994,
    "photos": [
     {
      "file": "photos/ortofoto/SJA1593000.jpg",
@@ -417,33 +407,33 @@
     }
    ],
    "notes": [],
-   "q": 2.24,
-   "median_now": 0.69,
-   "percentile": 99,
+   "q": 2.14,
+   "median_now": 0.68,
+   "percentile": 97,
    "validated": false,
-   "specific_runoff": 11.4,
+   "specific_runoff": 10.9,
    "median_specific_runoff": 3.5,
-   "level_cm": 56,
+   "level_cm": 54,
    "median_level_cm": 27,
    "level_delta_3h": null,
    "level_delta_6h": null,
    "level_delta_12h": null,
    "level_delta_24h": null,
    "level_delta_h": {},
-   "water_temp": 4.3,
-   "median_water_temp": 2.9,
+   "water_temp": 5.1,
+   "median_water_temp": 3.0,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "water_temp": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     }
    }
   },
@@ -460,7 +450,7 @@
    "opened": 1924,
    "automated": 2007,
    "series_start": "23.06.1924",
-   "series_days": 37437,
+   "series_days": 37438,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4385000.jpg",
@@ -469,37 +459,37 @@
     }
    ],
    "notes": [],
-   "q": 61.6,
-   "median_now": 14.65,
+   "q": 64.0,
+   "median_now": 14.6,
    "percentile": 98,
    "validated": false,
-   "specific_runoff": 32.7,
+   "specific_runoff": 34.0,
    "median_specific_runoff": 7.8,
    "level_cm": 210,
-   "median_level_cm": 110,
+   "median_level_cm": 109,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -2,
+   "level_delta_6h": 0,
+   "level_delta_12h": -1,
    "level_delta_24h": -2,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.7,
+   "water_temp": 3.8,
    "median_water_temp": 0.6,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -516,7 +506,7 @@
    "opened": 1937,
    "automated": 2007,
    "series_start": "06.06.1937",
-   "series_days": 16426,
+   "series_days": 16427,
    "photos": [
     {
      "file": "photos/ortofoto/SJA3814000.jpg",
@@ -525,37 +515,36 @@
     }
    ],
    "notes": [],
-   "q": 24.4,
+   "q": 22.3,
    "median_now": 8.235,
-   "percentile": 98,
+   "percentile": 97,
    "validated": false,
-   "specific_runoff": 26.8,
+   "specific_runoff": 24.5,
    "median_specific_runoff": 9.0,
-   "level_cm": 114,
+   "level_cm": 115,
    "median_level_cm": 81,
    "level_delta_3h": null,
-   "level_delta_6h": 0,
-   "level_delta_12h": -2,
-   "level_delta_24h": -4,
+   "level_delta_6h": null,
+   "level_delta_12h": 1,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "6h": 5,
-    "12h": 11,
-    "24h": 25
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.2,
-   "median_water_temp": 0.8,
+   "water_temp": 3.5,
+   "median_water_temp": 0.9,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -572,7 +561,7 @@
    "opened": 1924,
    "automated": 2006,
    "series_start": "31.07.1924",
-   "series_days": 37398,
+   "series_days": 37399,
    "photos": [
     {
      "file": "photos/ortofoto/SJA9179000.jpg",
@@ -581,37 +570,37 @@
     }
    ],
    "notes": [],
-   "q": 117.0,
-   "median_now": 22.2,
-   "percentile": 97,
+   "q": 98.5,
+   "median_now": 21.6,
+   "percentile": 96,
    "validated": false,
-   "specific_runoff": 44.3,
-   "median_specific_runoff": 8.4,
-   "level_cm": 148,
-   "median_level_cm": 67,
+   "specific_runoff": 37.3,
+   "median_specific_runoff": 8.2,
+   "level_cm": 146,
+   "median_level_cm": 66,
    "level_delta_3h": null,
-   "level_delta_6h": -4,
+   "level_delta_6h": -2,
    "level_delta_12h": -6,
-   "level_delta_24h": -12,
+   "level_delta_24h": -11,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.0,
+   "water_temp": 4.1,
    "median_water_temp": 1.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -628,7 +617,7 @@
    "opened": 1923,
    "automated": 2007,
    "series_start": "28.03.1923",
-   "series_days": 37976,
+   "series_days": 37977,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4444000.jpg",
@@ -637,37 +626,37 @@
     }
    ],
    "notes": [],
-   "q": 19.3,
-   "median_now": 5.97,
-   "percentile": 94,
+   "q": 18.2,
+   "median_now": 5.94,
+   "percentile": 93,
    "validated": false,
-   "specific_runoff": 30.3,
-   "median_specific_runoff": 9.4,
+   "specific_runoff": 28.6,
+   "median_specific_runoff": 9.3,
    "level_cm": 146,
    "median_level_cm": 104,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -3,
-   "level_delta_24h": -4,
+   "level_delta_6h": 0,
+   "level_delta_12h": -1,
+   "level_delta_24h": -2,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.2,
-   "median_water_temp": 2.5,
+   "water_temp": 4.3,
+   "median_water_temp": 2.6,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -684,7 +673,7 @@
    "opened": 1929,
    "automated": 2011,
    "series_start": "19.06.1929",
-   "series_days": 31036,
+   "series_days": 31037,
    "photos": [
     {
      "file": "photos/ortofoto/SJA1098000.jpg",
@@ -693,37 +682,37 @@
     }
    ],
    "notes": [],
-   "q": 13.0,
-   "median_now": 4.055,
+   "q": 12.9,
+   "median_now": 4.05,
    "percentile": 100,
    "validated": false,
-   "specific_runoff": 30.9,
+   "specific_runoff": 30.6,
    "median_specific_runoff": 9.6,
-   "level_cm": 241,
+   "level_cm": 242,
    "median_level_cm": 170,
    "level_delta_3h": null,
-   "level_delta_6h": 0,
-   "level_delta_12h": -1,
-   "level_delta_24h": -2,
+   "level_delta_6h": 1,
+   "level_delta_12h": 1,
+   "level_delta_24h": 0,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.7,
-   "median_water_temp": 2.3,
+   "median_water_temp": 2.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -740,7 +729,7 @@
    "opened": 1954,
    "automated": 2010,
    "series_start": "30.09.1954",
-   "series_days": 26381,
+   "series_days": 26382,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2259000.jpg",
@@ -749,37 +738,37 @@
     }
    ],
    "notes": [],
-   "q": 3.83,
+   "q": 4.19,
    "median_now": 1.805,
-   "percentile": 94,
+   "percentile": 96,
    "validated": false,
-   "specific_runoff": 14.5,
+   "specific_runoff": 15.9,
    "median_specific_runoff": 6.8,
-   "level_cm": 195,
+   "level_cm": 197,
    "median_level_cm": 136,
    "level_delta_3h": null,
-   "level_delta_6h": 3,
-   "level_delta_12h": 3,
+   "level_delta_6h": 2,
+   "level_delta_12h": 5,
    "level_delta_24h": 6,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 2.9,
    "median_water_temp": 1.0,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -796,7 +785,7 @@
    "opened": 2022,
    "automated": 2022,
    "series_start": "01.11.2022",
-   "series_days": 8839,
+   "series_days": 8840,
    "photos": [
     {
      "file": "photos/ortofoto/SJB4324000.jpg",
@@ -805,37 +794,37 @@
     }
    ],
    "notes": [],
-   "q": 2.45,
-   "median_now": 0.48,
-   "percentile": 97,
+   "q": 1.95,
+   "median_now": 0.5,
+   "percentile": 91,
    "validated": false,
-   "specific_runoff": 46.6,
-   "median_specific_runoff": 9.1,
+   "specific_runoff": 37.1,
+   "median_specific_runoff": 9.5,
    "level_cm": 88,
-   "median_level_cm": 81,
+   "median_level_cm": 80,
    "level_delta_3h": null,
-   "level_delta_6h": -4,
-   "level_delta_12h": -6,
-   "level_delta_24h": -13,
+   "level_delta_6h": 0,
+   "level_delta_12h": -4,
+   "level_delta_24h": -10,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.9,
-   "median_water_temp": 3.1,
+   "median_water_temp": 3.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -852,7 +841,7 @@
    "opened": 1927,
    "automated": 2011,
    "series_start": "28.10.1927",
-   "series_days": 36149,
+   "series_days": 36150,
    "photos": [
     {
      "file": "photos/ortofoto/SJA1582000.jpg",
@@ -861,37 +850,37 @@
     }
    ],
    "notes": [],
-   "q": 2.76,
+   "q": 2.38,
    "median_now": 0.72,
-   "percentile": 97,
+   "percentile": 95,
    "validated": false,
-   "specific_runoff": 32.9,
+   "specific_runoff": 28.3,
    "median_specific_runoff": 8.6,
-   "level_cm": 108,
-   "median_level_cm": 78,
+   "level_cm": 107,
+   "median_level_cm": 77,
    "level_delta_3h": null,
-   "level_delta_6h": -2,
+   "level_delta_6h": -1,
    "level_delta_12h": -3,
-   "level_delta_24h": -8,
+   "level_delta_24h": -6,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.7,
    "median_water_temp": 2.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -908,7 +897,7 @@
    "opened": 1961,
    "automated": null,
    "series_start": "01.12.1961",
-   "series_days": 23372,
+   "series_days": 23373,
    "photos": [
     {
      "file": "photos/ortofoto/SJB4488000.jpg",
@@ -917,11 +906,11 @@
     }
    ],
    "notes": [],
-   "q": 0.046,
+   "q": 0.047,
    "median_now": 0.016,
    "percentile": 95,
    "validated": false,
-   "specific_runoff": 19.8,
+   "specific_runoff": 20.2,
    "median_specific_runoff": 6.9,
    "level_cm": 33,
    "median_level_cm": 24,
@@ -934,13 +923,13 @@
    "median_water_temp": null,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "water_temp": null
    }
@@ -958,7 +947,7 @@
    "opened": 1930,
    "automated": 2006,
    "series_start": "10.10.1930",
-   "series_days": 7295,
+   "series_days": 7296,
    "photos": [
     {
      "file": "photos/ortofoto/SJA7798000.jpg",
@@ -967,37 +956,37 @@
     }
    ],
    "notes": [],
-   "q": 5.23,
-   "median_now": 2.7,
+   "q": 5.11,
+   "median_now": 2.74,
    "percentile": 100,
    "validated": false,
-   "specific_runoff": 21.3,
-   "median_specific_runoff": 11.0,
+   "specific_runoff": 20.8,
+   "median_specific_runoff": 11.1,
    "level_cm": 98,
-   "median_level_cm": 87,
+   "median_level_cm": 88,
    "level_delta_3h": null,
-   "level_delta_6h": 1,
-   "level_delta_12h": 0,
+   "level_delta_6h": 0,
+   "level_delta_12h": 1,
    "level_delta_24h": 0,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 17,
-    "24h": 18
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 5.2,
-   "median_water_temp": 2.8,
+   "median_water_temp": 2.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1014,7 +1003,7 @@
    "opened": 1969,
    "automated": 2011,
    "series_start": "30.10.1969",
-   "series_days": 20870,
+   "series_days": 20871,
    "photos": [
     {
      "file": "photos/ortofoto/SJA7233000.jpg",
@@ -1023,36 +1012,35 @@
     }
    ],
    "notes": [],
-   "q": 3.7,
-   "median_now": 1.14,
-   "percentile": 96,
+   "q": 3.07,
+   "median_now": 1.16,
+   "percentile": 93,
    "validated": false,
-   "specific_runoff": 37.7,
-   "median_specific_runoff": 11.6,
-   "level_cm": 160,
+   "specific_runoff": 31.3,
+   "median_specific_runoff": 11.8,
+   "level_cm": 147,
    "median_level_cm": 115,
    "level_delta_3h": null,
    "level_delta_6h": null,
-   "level_delta_12h": -10,
+   "level_delta_12h": null,
    "level_delta_24h": -13,
    "level_delta_h": {
-    "12h": 14,
-    "24h": 21
+    "24h": 24
    },
-   "water_temp": 4.5,
+   "water_temp": 4.4,
    "median_water_temp": 2.6,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-22T15:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-22T15:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1069,7 +1057,7 @@
    "opened": 1933,
    "automated": 2012,
    "series_start": "08.09.1933",
-   "series_days": 34080,
+   "series_days": 34081,
    "photos": [
     {
      "file": "photos/ortofoto/SJA6159000.jpg",
@@ -1078,37 +1066,37 @@
     }
    ],
    "notes": [],
-   "q": 5.54,
+   "q": 5.24,
    "median_now": 1.61,
-   "percentile": 95,
+   "percentile": 94,
    "validated": false,
-   "specific_runoff": 38.7,
+   "specific_runoff": 36.6,
    "median_specific_runoff": 11.3,
-   "level_cm": 82,
+   "level_cm": 83,
    "median_level_cm": 67,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -1,
-   "level_delta_24h": -5,
+   "level_delta_6h": 1,
+   "level_delta_12h": 0,
+   "level_delta_24h": -3,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 5.1,
-   "median_water_temp": 4.1,
+   "median_water_temp": 4.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1125,7 +1113,7 @@
    "opened": 2002,
    "automated": 2006,
    "series_start": "04.06.2002",
-   "series_days": 7660,
+   "series_days": 7661,
    "photos": [
     {
      "file": "photos/ortofoto/SJA7746000.jpg",
@@ -1134,37 +1122,37 @@
     }
    ],
    "notes": [],
-   "q": 4.67,
-   "median_now": 2.705,
-   "percentile": 84,
+   "q": 4.91,
+   "median_now": 2.67,
+   "percentile": 85,
    "validated": false,
-   "specific_runoff": 15.9,
-   "median_specific_runoff": 9.2,
-   "level_cm": 131,
+   "specific_runoff": 16.7,
+   "median_specific_runoff": 9.1,
+   "level_cm": 130,
    "median_level_cm": 111,
    "level_delta_3h": null,
-   "level_delta_6h": 0,
-   "level_delta_12h": 1,
-   "level_delta_24h": 2,
+   "level_delta_6h": -1,
+   "level_delta_12h": -1,
+   "level_delta_24h": 1,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 3.7,
    "median_water_temp": 1.3,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1181,7 +1169,7 @@
    "opened": 2006,
    "automated": 2006,
    "series_start": "27.09.2006",
-   "series_days": 7295,
+   "series_days": 7296,
    "photos": [
     {
      "file": "photos/ortofoto/SJA6683000.jpg",
@@ -1190,37 +1178,37 @@
     }
    ],
    "notes": [],
-   "q": 27.5,
-   "median_now": 15.5,
-   "percentile": 94,
+   "q": 28.8,
+   "median_now": 15.6,
+   "percentile": 95,
    "validated": false,
-   "specific_runoff": 15.6,
+   "specific_runoff": 16.3,
    "median_specific_runoff": 8.8,
-   "level_cm": 243,
+   "level_cm": 244,
    "median_level_cm": 166,
    "level_delta_3h": null,
-   "level_delta_6h": 2,
-   "level_delta_12h": 4,
+   "level_delta_6h": 1,
+   "level_delta_12h": 3,
    "level_delta_24h": 6,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.2,
+   "water_temp": 3.3,
    "median_water_temp": 1.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1237,7 +1225,7 @@
    "opened": 1963,
    "automated": null,
    "series_start": "20.10.1963",
-   "series_days": 27290,
+   "series_days": 27291,
    "photos": [
     {
      "file": "photos/ortofoto/SJB4487000.jpg",
@@ -1246,14 +1234,14 @@
     }
    ],
    "notes": [],
-   "q": 0.505,
+   "q": 0.451,
    "median_now": 0.072,
-   "percentile": 99,
+   "percentile": 98,
    "validated": false,
-   "specific_runoff": 26.0,
+   "specific_runoff": 23.2,
    "median_specific_runoff": 3.7,
-   "level_cm": 103,
-   "median_level_cm": 71,
+   "level_cm": 100,
+   "median_level_cm": 72,
    "level_delta_3h": null,
    "level_delta_6h": null,
    "level_delta_12h": null,
@@ -1263,13 +1251,13 @@
    "median_water_temp": 1.6,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "water_temp": null
    }
@@ -1287,7 +1275,7 @@
    "opened": 1902,
    "automated": 2002,
    "series_start": "20.08.1902",
-   "series_days": 8741,
+   "series_days": 8742,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4515000.jpg",
@@ -1296,37 +1284,37 @@
     }
    ],
    "notes": [],
-   "q": 174.0,
-   "median_now": 382.0,
+   "q": 191.0,
+   "median_now": 381.0,
    "percentile": 0,
    "validated": false,
-   "specific_runoff": 3.1,
+   "specific_runoff": 3.4,
    "median_specific_runoff": 6.8,
-   "level_cm": 154,
+   "level_cm": 157,
    "median_level_cm": 153,
    "level_delta_3h": null,
-   "level_delta_6h": 2,
-   "level_delta_12h": 11,
-   "level_delta_24h": 12,
+   "level_delta_6h": 3,
+   "level_delta_12h": 5,
+   "level_delta_24h": 15,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 17,
-    "24h": 18
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 1.3,
+   "water_temp": 1.2,
    "median_water_temp": 1.1,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1343,7 +1331,7 @@
    "opened": 1902,
    "automated": 2010,
    "series_start": "22.09.1902",
-   "series_days": 37975,
+   "series_days": 37976,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2718000.jpg",
@@ -1358,31 +1346,31 @@
    "validated": false,
    "specific_runoff": 4.6,
    "median_specific_runoff": 5.2,
-   "level_cm": 47,
+   "level_cm": 49,
    "median_level_cm": 57,
    "level_delta_3h": null,
-   "level_delta_6h": 1,
-   "level_delta_12h": 1,
-   "level_delta_24h": 0,
+   "level_delta_6h": 2,
+   "level_delta_12h": 3,
+   "level_delta_24h": 3,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 2.5,
    "median_water_temp": 0.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1399,7 +1387,7 @@
    "opened": 1928,
    "automated": 2010,
    "series_start": "25.04.1928",
-   "series_days": 36034,
+   "series_days": 36035,
    "photos": [
     {
      "file": "photos/ortofoto/SJA6334000.jpg",
@@ -1408,12 +1396,12 @@
     }
    ],
    "notes": [],
-   "q": 35.4,
-   "median_now": 8.45,
+   "q": 35.7,
+   "median_now": 8.33,
    "percentile": 98,
    "validated": false,
-   "specific_runoff": 33.7,
-   "median_specific_runoff": 8.1,
+   "specific_runoff": 34.0,
+   "median_specific_runoff": 7.9,
    "level_cm": 154,
    "median_level_cm": 61,
    "level_delta_3h": null,
@@ -1421,24 +1409,24 @@
    "level_delta_12h": 0,
    "level_delta_24h": -1,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.6,
-   "median_water_temp": 0.7,
+   "water_temp": 3.7,
+   "median_water_temp": 0.8,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1455,7 +1443,7 @@
    "opened": 1924,
    "automated": 2007,
    "series_start": "14.07.1924",
-   "series_days": 37429,
+   "series_days": 37430,
    "photos": [
     {
      "file": "photos/ortofoto/SJA3204000.jpg",
@@ -1464,37 +1452,37 @@
     }
    ],
    "notes": [],
-   "q": 22.2,
-   "median_now": 4.395,
+   "q": 21.3,
+   "median_now": 4.37,
    "percentile": 98,
    "validated": false,
-   "specific_runoff": 30.0,
+   "specific_runoff": 28.8,
    "median_specific_runoff": 5.9,
-   "level_cm": 89,
+   "level_cm": 88,
    "median_level_cm": 34,
    "level_delta_3h": null,
-   "level_delta_6h": 1,
+   "level_delta_6h": -1,
    "level_delta_12h": 0,
    "level_delta_24h": -2,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.8,
+   "water_temp": 3.9,
    "median_water_temp": 0.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1511,7 +1499,7 @@
    "opened": 1973,
    "automated": 2006,
    "series_start": "10.01.1973",
-   "series_days": 17156,
+   "series_days": 17157,
    "photos": [
     {
      "file": "photos/ortofoto/SJA6279000.jpg",
@@ -1520,37 +1508,37 @@
     }
    ],
    "notes": [],
-   "q": 26.7,
-   "median_now": 7.75,
-   "percentile": 99,
+   "q": 24.9,
+   "median_now": 7.72,
+   "percentile": 98,
    "validated": false,
-   "specific_runoff": 32.2,
+   "specific_runoff": 30.0,
    "median_specific_runoff": 9.3,
-   "level_cm": 145,
+   "level_cm": 144,
    "median_level_cm": 140,
    "level_delta_3h": null,
-   "level_delta_6h": -2,
-   "level_delta_12h": -2,
-   "level_delta_24h": -5,
+   "level_delta_6h": -1,
+   "level_delta_12h": -3,
+   "level_delta_24h": -4,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.0,
-   "median_water_temp": 1.3,
+   "water_temp": 4.1,
+   "median_water_temp": 1.5,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1567,7 +1555,7 @@
    "opened": 1961,
    "automated": 2006,
    "series_start": "25.12.1961",
-   "series_days": 9121,
+   "series_days": 9122,
    "photos": [
     {
      "file": "photos/ortofoto/SJA5928000.jpg",
@@ -1576,37 +1564,37 @@
     }
    ],
    "notes": [],
-   "q": 7.94,
+   "q": 7.64,
    "median_now": 4.58,
    "percentile": 97,
    "validated": false,
-   "specific_runoff": 10.7,
+   "specific_runoff": 10.3,
    "median_specific_runoff": 6.2,
    "level_cm": 108,
    "median_level_cm": 66,
    "level_delta_3h": null,
    "level_delta_6h": 0,
    "level_delta_12h": 0,
-   "level_delta_24h": -3,
+   "level_delta_24h": -2,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.0,
+   "water_temp": 4.1,
    "median_water_temp": 2.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1623,7 +1611,7 @@
    "opened": 1985,
    "automated": 2007,
    "series_start": "01.06.1985",
-   "series_days": 15179,
+   "series_days": 15180,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8796000.jpg",
@@ -1632,37 +1620,37 @@
     }
    ],
    "notes": [],
-   "q": 3.17,
-   "median_now": 1.42,
-   "percentile": 93,
+   "q": 2.74,
+   "median_now": 1.43,
+   "percentile": 88,
    "validated": false,
-   "specific_runoff": 13.2,
+   "specific_runoff": 11.4,
    "median_specific_runoff": 5.9,
-   "level_cm": 72,
-   "median_level_cm": 50,
+   "level_cm": 75,
+   "median_level_cm": 51,
    "level_delta_3h": null,
-   "level_delta_6h": 2,
-   "level_delta_12h": 2,
-   "level_delta_24h": -2,
+   "level_delta_6h": 3,
+   "level_delta_12h": 5,
+   "level_delta_24h": 3,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.3,
+   "water_temp": 4.4,
    "median_water_temp": 1.1,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1679,7 +1667,7 @@
    "opened": 1930,
    "automated": 2010,
    "series_start": "15.07.1930",
-   "series_days": 25924,
+   "series_days": 25925,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4084000.jpg",
@@ -1688,37 +1676,37 @@
     }
    ],
    "notes": [],
-   "q": 8.71,
-   "median_now": 2.46,
-   "percentile": 97,
+   "q": 8.01,
+   "median_now": 2.43,
+   "percentile": 96,
    "validated": false,
-   "specific_runoff": 30.7,
-   "median_specific_runoff": 8.7,
-   "level_cm": 132,
+   "specific_runoff": 28.2,
+   "median_specific_runoff": 8.6,
+   "level_cm": 131,
    "median_level_cm": 74,
    "level_delta_3h": null,
    "level_delta_6h": -1,
-   "level_delta_12h": -3,
-   "level_delta_24h": -7,
+   "level_delta_12h": -2,
+   "level_delta_24h": -6,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 5.8,
+   "water_temp": 5.9,
    "median_water_temp": 2.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1735,7 +1723,7 @@
    "opened": 1923,
    "automated": 2007,
    "series_start": "29.03.1923",
-   "series_days": 37975,
+   "series_days": 37976,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2129000.jpg",
@@ -1744,37 +1732,37 @@
     }
    ],
    "notes": [],
-   "q": 24.0,
+   "q": 23.7,
    "median_now": 4.32,
    "percentile": 99,
    "validated": false,
-   "specific_runoff": 30.6,
+   "specific_runoff": 30.2,
    "median_specific_runoff": 5.5,
-   "level_cm": 108,
+   "level_cm": 109,
    "median_level_cm": 42,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -1,
-   "level_delta_24h": -2,
+   "level_delta_6h": 1,
+   "level_delta_12h": 0,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.2,
    "median_water_temp": 2.0,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1791,7 +1779,7 @@
    "opened": 1960,
    "automated": 2011,
    "series_start": "01.11.1960",
-   "series_days": 24157,
+   "series_days": 24158,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4401000.jpg",
@@ -1800,37 +1788,37 @@
     }
    ],
    "notes": [],
-   "q": 2.48,
+   "q": 2.23,
    "median_now": 1.02,
-   "percentile": 96,
+   "percentile": 93,
    "validated": false,
-   "specific_runoff": 20.0,
+   "specific_runoff": 18.0,
    "median_specific_runoff": 8.2,
    "level_cm": 57,
    "median_level_cm": 58,
    "level_delta_3h": null,
    "level_delta_6h": 0,
    "level_delta_12h": 0,
-   "level_delta_24h": -2,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.3,
    "median_water_temp": 1.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1847,7 +1835,7 @@
    "opened": 1922,
    "automated": 2006,
    "series_start": "05.08.1922",
-   "series_days": 38341,
+   "series_days": 38342,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2731000.jpg",
@@ -1856,37 +1844,37 @@
     }
    ],
    "notes": [],
-   "q": 152.0,
-   "median_now": 44.5,
+   "q": 148.0,
+   "median_now": 44.25,
    "percentile": 95,
    "validated": false,
-   "specific_runoff": 29.6,
-   "median_specific_runoff": 8.7,
-   "level_cm": 191,
-   "median_level_cm": 95,
+   "specific_runoff": 28.8,
+   "median_specific_runoff": 8.6,
+   "level_cm": 190,
+   "median_level_cm": 94,
    "level_delta_3h": null,
    "level_delta_6h": -1,
    "level_delta_12h": -2,
    "level_delta_24h": -4,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.7,
+   "water_temp": 3.8,
    "median_water_temp": 0.9,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -1903,7 +1891,7 @@
    "opened": 2017,
    "automated": null,
    "series_start": "02.12.2017",
-   "series_days": 2578,
+   "series_days": 2579,
    "photos": [
     {
      "file": "photos/ortofoto/SJB3766000.jpg",
@@ -1912,33 +1900,33 @@
     }
    ],
    "notes": [],
-   "q": 15.1,
-   "median_now": 7.01,
-   "percentile": 94,
+   "q": 14.8,
+   "median_now": 7.02,
+   "percentile": 92,
    "validated": false,
-   "specific_runoff": 26.4,
+   "specific_runoff": 25.9,
    "median_specific_runoff": 12.3,
-   "level_cm": 177,
-   "median_level_cm": 116,
+   "level_cm": 175,
+   "median_level_cm": 117,
    "level_delta_3h": null,
    "level_delta_6h": null,
    "level_delta_12h": null,
    "level_delta_24h": null,
    "level_delta_h": {},
-   "water_temp": 3.7,
-   "median_water_temp": 2.1,
+   "water_temp": 4.3,
+   "median_water_temp": 2.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "water_temp": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     }
    }
   },
@@ -1955,7 +1943,7 @@
    "opened": 1931,
    "automated": 2006,
    "series_start": "15.08.1931",
-   "series_days": 34826,
+   "series_days": 34827,
    "photos": [
     {
      "file": "photos/ortofoto/SJA0234000.jpg",
@@ -1964,37 +1952,37 @@
     }
    ],
    "notes": [],
-   "q": 64.7,
-   "median_now": 19.8,
-   "percentile": 96,
+   "q": 55.1,
+   "median_now": 19.7,
+   "percentile": 94,
    "validated": false,
-   "specific_runoff": 31.6,
-   "median_specific_runoff": 9.7,
-   "level_cm": 103,
-   "median_level_cm": 65,
+   "specific_runoff": 26.9,
+   "median_specific_runoff": 9.6,
+   "level_cm": 102,
+   "median_level_cm": 64,
    "level_delta_3h": null,
    "level_delta_6h": -1,
-   "level_delta_12h": -4,
-   "level_delta_24h": -6,
+   "level_delta_12h": -2,
+   "level_delta_24h": -5,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 17,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.1,
-   "median_water_temp": 0.9,
+   "water_temp": 4.2,
+   "median_water_temp": 1.1,
    "measured": {
     "q": {
-     "date": "2026-12-19"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-19"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2011,7 +1999,7 @@
    "opened": 1931,
    "automated": 2010,
    "series_start": "15.07.1931",
-   "series_days": 34859,
+   "series_days": 34860,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8256000.jpg",
@@ -2020,37 +2008,37 @@
     }
    ],
    "notes": [],
-   "q": 22.9,
-   "median_now": 8.47,
-   "percentile": 98,
+   "q": 22.4,
+   "median_now": 8.38,
+   "percentile": 97,
    "validated": false,
-   "specific_runoff": 21.2,
-   "median_specific_runoff": 7.8,
+   "specific_runoff": 20.7,
+   "median_specific_runoff": 7.7,
    "level_cm": 164,
    "median_level_cm": 115,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
+   "level_delta_6h": 0,
    "level_delta_12h": -1,
-   "level_delta_24h": -3,
+   "level_delta_24h": -2,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.1,
-   "median_water_temp": 1.6,
+   "median_water_temp": 1.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2067,7 +2055,7 @@
    "opened": 2006,
    "automated": null,
    "series_start": "14.06.2006",
-   "series_days": 6926,
+   "series_days": 6927,
    "photos": [
     {
      "file": "photos/ortofoto/SJA5604000.jpg",
@@ -2076,37 +2064,37 @@
     }
    ],
    "notes": [],
-   "q": 4.95,
-   "median_now": 2.06,
-   "percentile": 98,
+   "q": 4.93,
+   "median_now": 2.11,
+   "percentile": 97,
    "validated": false,
-   "specific_runoff": 23.0,
-   "median_specific_runoff": 9.6,
-   "level_cm": 61,
+   "specific_runoff": 22.9,
+   "median_specific_runoff": 9.8,
+   "level_cm": 62,
    "median_level_cm": 48,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
+   "level_delta_6h": 1,
    "level_delta_12h": 0,
-   "level_delta_24h": 0,
+   "level_delta_24h": 1,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 18
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 5.0,
    "median_water_temp": 1.9,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2123,7 +2111,7 @@
    "opened": 1955,
    "automated": 2006,
    "series_start": "01.11.1955",
-   "series_days": 19348,
+   "series_days": 19349,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2558000.jpg",
@@ -2144,31 +2132,31 @@
    "validated": false,
    "specific_runoff": 40.1,
    "median_specific_runoff": 7.4,
-   "level_cm": 217,
-   "median_level_cm": 95,
+   "level_cm": 219,
+   "median_level_cm": 94,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -5,
-   "level_delta_24h": -8,
+   "level_delta_6h": 2,
+   "level_delta_12h": 1,
+   "level_delta_24h": -4,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 17,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.3,
+   "water_temp": 3.4,
    "median_water_temp": 1.5,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2185,7 +2173,7 @@
    "opened": 2006,
    "automated": 2006,
    "series_start": "06.10.2006",
-   "series_days": 7295,
+   "series_days": 7296,
    "photos": [
     {
      "file": "photos/ortofoto/SJA9057000.jpg",
@@ -2194,37 +2182,37 @@
     }
    ],
    "notes": [],
-   "q": 22.6,
-   "median_now": 8.89,
-   "percentile": 88,
+   "q": 17.5,
+   "median_now": 8.94,
+   "percentile": 83,
    "validated": false,
-   "specific_runoff": 41.5,
-   "median_specific_runoff": 16.3,
+   "specific_runoff": 32.2,
+   "median_specific_runoff": 16.4,
    "level_cm": 136,
    "median_level_cm": 113,
    "level_delta_3h": null,
-   "level_delta_6h": -2,
-   "level_delta_12h": -3,
-   "level_delta_24h": -9,
+   "level_delta_6h": 0,
+   "level_delta_12h": -2,
+   "level_delta_24h": -6,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.3,
-   "median_water_temp": 1.1,
+   "water_temp": 4.4,
+   "median_water_temp": 1.3,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2241,7 +2229,7 @@
    "opened": 1979,
    "automated": 2006,
    "series_start": "01.11.1979",
-   "series_days": 13638,
+   "series_days": 13639,
    "photos": [
     {
      "file": "photos/ortofoto/SJA7595000.jpg",
@@ -2250,36 +2238,37 @@
     }
    ],
    "notes": [],
-   "q": 5.69,
-   "median_now": 1.89,
-   "percentile": 92,
+   "q": 4.61,
+   "median_now": 1.87,
+   "percentile": 89,
    "validated": false,
-   "specific_runoff": 32.0,
-   "median_specific_runoff": 10.6,
-   "level_cm": 128,
+   "specific_runoff": 25.9,
+   "median_specific_runoff": 10.5,
+   "level_cm": 129,
    "median_level_cm": 90,
    "level_delta_3h": null,
-   "level_delta_6h": 0,
-   "level_delta_12h": -1,
-   "level_delta_24h": null,
+   "level_delta_6h": 1,
+   "level_delta_12h": 1,
+   "level_delta_24h": 0,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12
+    "6h": 6,
+    "12h": 13,
+    "24h": 18
    },
    "water_temp": 4.4,
-   "median_water_temp": 0.6,
+   "median_water_temp": 0.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2296,7 +2285,7 @@
    "opened": 1975,
    "automated": 2010,
    "series_start": "15.10.1975",
-   "series_days": 18696,
+   "series_days": 18697,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4331000.jpg",
@@ -2305,33 +2294,33 @@
     }
    ],
    "notes": [],
-   "q": 0.396,
+   "q": 0.368,
    "median_now": 0.19,
-   "percentile": 95,
+   "percentile": 94,
    "validated": false,
-   "specific_runoff": 51.4,
+   "specific_runoff": 47.8,
    "median_specific_runoff": 24.7,
-   "level_cm": 88,
+   "level_cm": 85,
    "median_level_cm": 59,
    "level_delta_3h": null,
    "level_delta_6h": null,
    "level_delta_12h": null,
    "level_delta_24h": null,
    "level_delta_h": {},
-   "water_temp": 5.8,
+   "water_temp": 6.3,
    "median_water_temp": 4.8,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "water_temp": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     }
    }
   },
@@ -2348,7 +2337,7 @@
    "opened": 2006,
    "automated": 2006,
    "series_start": "27.09.2006",
-   "series_days": 7294,
+   "series_days": 7295,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4907000.jpg",
@@ -2357,38 +2346,30 @@
     }
    ],
    "notes": [],
-   "q": 19.8,
-   "median_now": 8.63,
-   "percentile": 89,
+   "q": 17.1,
+   "median_now": 9.09,
+   "percentile": 82,
    "validated": false,
-   "specific_runoff": 36.0,
-   "median_specific_runoff": 15.7,
-   "level_cm": 176,
+   "specific_runoff": 31.1,
+   "median_specific_runoff": 16.5,
+   "level_cm": null,
    "median_level_cm": 130,
    "level_delta_3h": null,
-   "level_delta_6h": -3,
-   "level_delta_12h": -7,
-   "level_delta_24h": -14,
-   "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
-   },
-   "water_temp": 4.4,
+   "level_delta_6h": null,
+   "level_delta_12h": null,
+   "level_delta_24h": null,
+   "level_delta_h": {},
+   "water_temp": null,
    "median_water_temp": 1.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
-    "level": {
-     "time": "2026-12-23T09:00:00Z"
-    },
-    "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
-    }
+    "level": null,
+    "water_temp": null
    }
   },
   {
@@ -2404,7 +2385,7 @@
    "opened": 2006,
    "automated": 2010,
    "series_start": "22.08.2006",
-   "series_days": 5834,
+   "series_days": 5835,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8909000.jpg",
@@ -2413,37 +2394,36 @@
     }
    ],
    "notes": [],
-   "q": 9.89,
-   "median_now": 4.26,
+   "q": 9.41,
+   "median_now": 4.42,
    "percentile": 100,
    "validated": false,
-   "specific_runoff": 26.3,
-   "median_specific_runoff": 11.3,
+   "specific_runoff": 25.0,
+   "median_specific_runoff": 11.8,
    "level_cm": 70,
    "median_level_cm": 64,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -2,
+   "level_delta_6h": null,
+   "level_delta_12h": 0,
    "level_delta_24h": -2,
    "level_delta_h": {
-    "6h": 5,
-    "12h": 11,
-    "24h": 25
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 5.3,
+   "water_temp": 5.4,
    "median_water_temp": 2.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2460,7 +2440,7 @@
    "opened": 1955,
    "automated": null,
    "series_start": "30.08.1955",
-   "series_days": 26045,
+   "series_days": 26046,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8056000.jpg",
@@ -2469,37 +2449,36 @@
     }
    ],
    "notes": [],
-   "q": 11.9,
-   "median_now": 1.38,
+   "q": 11.1,
+   "median_now": 1.34,
    "percentile": 99,
    "validated": false,
-   "specific_runoff": 49.6,
-   "median_specific_runoff": 5.8,
-   "level_cm": 122,
+   "specific_runoff": 46.2,
+   "median_specific_runoff": 5.6,
+   "level_cm": 120,
    "median_level_cm": 62,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -3,
+   "level_delta_6h": null,
+   "level_delta_12h": -2,
    "level_delta_24h": -5,
    "level_delta_h": {
-    "6h": 5,
-    "12h": 11,
-    "24h": 25
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.1,
+   "water_temp": 3.3,
    "median_water_temp": 0.1,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2516,7 +2495,7 @@
    "opened": 2006,
    "automated": 2006,
    "series_start": "19.10.2006",
-   "series_days": 7051,
+   "series_days": 7052,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8903000.jpg",
@@ -2525,37 +2504,37 @@
     }
    ],
    "notes": [],
-   "q": 1.82,
+   "q": 1.5,
    "median_now": 0.89,
-   "percentile": 87,
+   "percentile": 82,
    "validated": false,
-   "specific_runoff": 21.8,
+   "specific_runoff": 18.0,
    "median_specific_runoff": 10.7,
-   "level_cm": 82,
-   "median_level_cm": 64,
+   "level_cm": 87,
+   "median_level_cm": 63,
    "level_delta_3h": null,
-   "level_delta_6h": 1,
-   "level_delta_12h": -1,
-   "level_delta_24h": -2,
+   "level_delta_6h": 5,
+   "level_delta_12h": 6,
+   "level_delta_24h": 4,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 17,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.9,
-   "median_water_temp": 1.3,
+   "median_water_temp": 1.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2572,7 +2551,7 @@
    "opened": 1924,
    "automated": null,
    "series_start": "25.07.1924",
-   "series_days": 12772,
+   "series_days": 12775,
    "photos": [
     {
      "file": "photos/ortofoto/SJA6842000.jpg",
@@ -2581,37 +2560,37 @@
     }
    ],
    "notes": [],
-   "q": 9.07,
+   "q": 9.02,
    "median_now": 2.37,
    "percentile": 97,
    "validated": false,
-   "specific_runoff": 29.5,
+   "specific_runoff": 29.4,
    "median_specific_runoff": 7.7,
-   "level_cm": 100,
-   "median_level_cm": 47,
+   "level_cm": 99,
+   "median_level_cm": 46,
    "level_delta_3h": null,
    "level_delta_6h": -1,
-   "level_delta_12h": -3,
-   "level_delta_24h": -6,
+   "level_delta_12h": -2,
+   "level_delta_24h": -5,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.0,
+   "water_temp": 3.2,
    "median_water_temp": 0.4,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2628,7 +2607,7 @@
    "opened": 1928,
    "automated": 2011,
    "series_start": "25.10.1928",
-   "series_days": 29636,
+   "series_days": 29637,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8764000.jpg",
@@ -2637,37 +2616,37 @@
     }
    ],
    "notes": [],
-   "q": 9.83,
+   "q": 9.61,
    "median_now": 3.14,
    "percentile": 99,
    "validated": false,
-   "specific_runoff": 31.9,
+   "specific_runoff": 31.2,
    "median_specific_runoff": 10.2,
    "level_cm": 53,
-   "median_level_cm": 52,
+   "median_level_cm": 53,
    "level_delta_3h": null,
    "level_delta_6h": 0,
-   "level_delta_12h": -1,
+   "level_delta_12h": 0,
    "level_delta_24h": -1,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.5,
-   "median_water_temp": 1.1,
+   "water_temp": 3.6,
+   "median_water_temp": 1.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2684,7 +2663,7 @@
    "opened": 1975,
    "automated": 2006,
    "series_start": "01.07.1975",
-   "series_days": 3727,
+   "series_days": 3728,
    "photos": [
     {
      "file": "photos/ortofoto/SJA8799000.jpg",
@@ -2693,37 +2672,36 @@
     }
    ],
    "notes": [],
-   "q": 5.0,
-   "median_now": 1.825,
-   "percentile": 95,
+   "q": 4.34,
+   "median_now": 1.845,
+   "percentile": 94,
    "validated": false,
-   "specific_runoff": 41.3,
-   "median_specific_runoff": 15.1,
-   "level_cm": 80,
+   "specific_runoff": 35.9,
+   "median_specific_runoff": 15.2,
+   "level_cm": 79,
    "median_level_cm": 74,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -2,
-   "level_delta_24h": -5,
+   "level_delta_6h": null,
+   "level_delta_12h": -1,
+   "level_delta_24h": -3,
    "level_delta_h": {
-    "6h": 5,
-    "12h": 11,
-    "24h": 25
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.0,
-   "median_water_temp": 0.2,
+   "median_water_temp": 0.3,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T02:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2740,7 +2718,7 @@
    "opened": 1926,
    "automated": 2006,
    "series_start": "13.07.1926",
-   "series_days": 26653,
+   "series_days": 26654,
    "photos": [
     {
      "file": "photos/ortofoto/SJA9204000.jpg",
@@ -2749,37 +2727,37 @@
     }
    ],
    "notes": [],
-   "q": 16.4,
-   "median_now": 5.655,
-   "percentile": 93,
+   "q": 14.6,
+   "median_now": 5.57,
+   "percentile": 91,
    "validated": false,
-   "specific_runoff": 28.1,
-   "median_specific_runoff": 9.7,
-   "level_cm": 125,
+   "specific_runoff": 25.0,
+   "median_specific_runoff": 9.5,
+   "level_cm": 124,
    "median_level_cm": 104,
    "level_delta_3h": null,
    "level_delta_6h": -1,
-   "level_delta_12h": -4,
-   "level_delta_24h": -6,
+   "level_delta_12h": -2,
+   "level_delta_24h": -5,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 18,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 4.7,
-   "median_water_temp": 1.6,
+   "median_water_temp": 1.7,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2796,7 +2774,7 @@
    "opened": 1929,
    "automated": 2007,
    "series_start": "27.06.1929",
-   "series_days": 35241,
+   "series_days": 35242,
    "photos": [
     {
      "file": "photos/ortofoto/SJA3959000.jpg",
@@ -2805,37 +2783,37 @@
     }
    ],
    "notes": [],
-   "q": 22.3,
-   "median_now": 4.22,
+   "q": 23.6,
+   "median_now": 4.205,
    "percentile": 99,
    "validated": false,
-   "specific_runoff": 46.7,
+   "specific_runoff": 49.4,
    "median_specific_runoff": 8.8,
    "level_cm": 217,
    "median_level_cm": 108,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": 0,
-   "level_delta_24h": 0,
+   "level_delta_6h": 0,
+   "level_delta_12h": -1,
+   "level_delta_24h": -1,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.0,
+   "water_temp": 4.1,
    "median_water_temp": 2.5,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2852,7 +2830,7 @@
    "opened": 1963,
    "automated": 2010,
    "series_start": "16.09.1963",
-   "series_days": 23001,
+   "series_days": 23002,
    "photos": [
     {
      "file": "photos/ortofoto/SJA1133000.jpg",
@@ -2861,37 +2839,37 @@
     }
    ],
    "notes": [],
-   "q": 1.2,
+   "q": 1.14,
    "median_now": 0.38,
-   "percentile": 94,
+   "percentile": 92,
    "validated": false,
-   "specific_runoff": 16.8,
+   "specific_runoff": 15.9,
    "median_specific_runoff": 5.3,
    "level_cm": 63,
    "median_level_cm": 44,
    "level_delta_3h": null,
-   "level_delta_6h": 1,
-   "level_delta_12h": 0,
+   "level_delta_6h": 0,
+   "level_delta_12h": 1,
    "level_delta_24h": 0,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 18
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
    "water_temp": 6.1,
    "median_water_temp": 4.1,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2908,7 +2886,7 @@
    "opened": 1921,
    "automated": 2010,
    "series_start": "29.08.1921",
-   "series_days": 38339,
+   "series_days": 38342,
    "photos": [
     {
      "file": "photos/ortofoto/SJA3413000.jpg",
@@ -2917,11 +2895,11 @@
     }
    ],
    "notes": [],
-   "q": 20.7,
+   "q": 21.2,
    "median_now": 6.46,
    "percentile": 97,
    "validated": false,
-   "specific_runoff": 19.8,
+   "specific_runoff": 20.3,
    "median_specific_runoff": 6.2,
    "level_cm": null,
    "median_level_cm": 53,
@@ -2930,18 +2908,18 @@
    "level_delta_12h": null,
    "level_delta_24h": null,
    "level_delta_h": {},
-   "water_temp": 3.7,
+   "water_temp": 3.8,
    "median_water_temp": 1.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": null,
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -2958,7 +2936,7 @@
    "opened": 1930,
    "automated": 2011,
    "series_start": "26.06.1930",
-   "series_days": 21540,
+   "series_days": 21541,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2072000.jpg",
@@ -2967,37 +2945,37 @@
     }
    ],
    "notes": [],
-   "q": 5.83,
-   "median_now": 2.29,
-   "percentile": 97,
+   "q": 5.29,
+   "median_now": 2.275,
+   "percentile": 94,
    "validated": false,
-   "specific_runoff": 28.9,
+   "specific_runoff": 26.2,
    "median_specific_runoff": 11.3,
-   "level_cm": 94,
+   "level_cm": 93,
    "median_level_cm": 81,
    "level_delta_3h": null,
    "level_delta_6h": -1,
    "level_delta_12h": -2,
-   "level_delta_24h": -6,
+   "level_delta_24h": -5,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 4.5,
-   "median_water_temp": 2.1,
+   "water_temp": 4.6,
+   "median_water_temp": 2.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -3014,7 +2992,7 @@
    "opened": 2010,
    "automated": 2010,
    "series_start": "10.09.2010",
-   "series_days": 4373,
+   "series_days": 4374,
    "photos": [
     {
      "file": "photos/ortofoto/SJA5230000.jpg",
@@ -3023,36 +3001,36 @@
     }
    ],
    "notes": [],
-   "q": 6.48,
-   "median_now": 4.96,
-   "percentile": 87,
+   "q": 6.7,
+   "median_now": 5.3,
+   "percentile": 90,
    "validated": false,
-   "specific_runoff": 11.1,
-   "median_specific_runoff": 8.5,
-   "level_cm": 78,
-   "median_level_cm": 66,
+   "specific_runoff": 11.5,
+   "median_specific_runoff": 9.1,
+   "level_cm": 91,
+   "median_level_cm": 68,
    "level_delta_3h": null,
-   "level_delta_6h": 1,
-   "level_delta_12h": null,
-   "level_delta_24h": 4,
+   "level_delta_6h": null,
+   "level_delta_12h": 13,
+   "level_delta_24h": 14,
    "level_delta_h": {
-    "6h": 6,
-    "24h": 28
+    "12h": 18,
+    "24h": 24
    },
-   "water_temp": 2.3,
+   "water_temp": 2.4,
    "median_water_temp": 0.8,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-22T21:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-22T21:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -3069,7 +3047,7 @@
    "opened": 1924,
    "automated": 2007,
    "series_start": "05.07.1924",
-   "series_days": 24919,
+   "series_days": 24920,
    "photos": [
     {
      "file": "photos/ortofoto/SJA4456000.jpg",
@@ -3084,37 +3062,37 @@
      "source": "Keskkonnaagentuur"
     }
    ],
-   "q": 12.5,
+   "q": 13.2,
    "median_now": 7.31,
-   "percentile": 93,
+   "percentile": 95,
    "validated": false,
-   "specific_runoff": 11.0,
+   "specific_runoff": 11.7,
    "median_specific_runoff": 6.5,
-   "level_cm": 51,
+   "level_cm": 53,
    "median_level_cm": 13,
    "level_delta_3h": null,
    "level_delta_6h": 2,
-   "level_delta_12h": 3,
-   "level_delta_24h": 0,
+   "level_delta_12h": 4,
+   "level_delta_24h": 3,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.2,
+   "water_temp": 3.3,
    "median_water_temp": 1.0,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   },
@@ -3131,7 +3109,7 @@
    "opened": 1928,
    "automated": 2007,
    "series_start": "18.03.1928",
-   "series_days": 29697,
+   "series_days": 29698,
    "photos": [
     {
      "file": "photos/ortofoto/SJA2835000.jpg",
@@ -3140,37 +3118,37 @@
     }
    ],
    "notes": [],
-   "q": 2.63,
-   "median_now": 2.14,
-   "percentile": 67,
+   "q": 4.69,
+   "median_now": 2.13,
+   "percentile": 92,
    "validated": false,
-   "specific_runoff": 9.7,
-   "median_specific_runoff": 7.9,
-   "level_cm": 212,
-   "median_level_cm": 158,
+   "specific_runoff": 17.2,
+   "median_specific_runoff": 7.8,
+   "level_cm": 213,
+   "median_level_cm": 157,
    "level_delta_3h": null,
-   "level_delta_6h": -1,
-   "level_delta_12h": -2,
-   "level_delta_24h": 60,
+   "level_delta_6h": 1,
+   "level_delta_12h": 0,
+   "level_delta_24h": -4,
    "level_delta_h": {
-    "6h": 7,
-    "12h": 12,
-    "24h": 25
+    "6h": 6,
+    "12h": 13,
+    "24h": 24
    },
-   "water_temp": 3.4,
-   "median_water_temp": 1.1,
+   "water_temp": 3.5,
+   "median_water_temp": 1.2,
    "measured": {
     "q": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "runoff": {
-     "date": "2026-12-21"
+     "date": "2026-12-22"
     },
     "level": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     },
     "water_temp": {
-     "time": "2026-12-23T09:00:00Z"
+     "time": "2026-12-23T15:00:00Z"
     }
    }
   }
